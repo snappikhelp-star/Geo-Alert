@@ -1,0 +1,171 @@
+Build a professional Android application named "Geo Alert Finder".
+
+Purpose:
+The app should help a user know when they arrive near a specific GPS location.
+
+Technology:
+- Flutter (latest stable)
+- Material 3
+- Google Maps Flutter
+- geolocator
+- geocoding
+- flutter_background_service
+- permission_handler
+- flutter_local_notifications
+- audioplayers
+- vibration
+- wakelock_plus
+- shared_preferences
+
+Features:
+
+1. Home Screen
+- Google Map
+- Live user location
+- Search location
+- Button:
+   • Set Target Location
+   • Start Monitoring
+   • Stop Monitoring
+
+2. Target Location
+Allow user to:
+- Tap on map
+OR
+- Paste Latitude
+- Paste Longitude
+
+Save location permanently.
+
+3. Radius Selector
+
+Allow user to select
+
+20 meters
+50 meters
+100 meters
+200 meters
+500 meters
+
+4. Background Monitoring
+
+App must continue monitoring even when screen is off.
+
+Location update every few seconds.
+
+Distance calculation:
+
+distanceBetween(
+currentLatitude,
+currentLongitude,
+targetLatitude,
+targetLongitude
+)
+
+5. Alert System
+
+When user enters selected radius:
+
+Immediately
+
+Play a very loud emergency siren continuously.
+
+Increase media volume to maximum if possible.
+
+Start flashlight blinking.
+
+Vibrate continuously.
+
+Show full screen red alert:
+
+⚠ TARGET LOCATION REACHED ⚠
+
+Display
+
+Distance
+
+Coordinates
+
+Current Time
+
+Buttons
+
+Stop Alarm
+
+Navigate
+
+6. Navigation
+
+Open Google Maps navigation
+
+from current location
+
+to target location.
+
+7. History
+
+Save
+
+Date
+
+Time
+
+Coordinates
+
+Distance
+
+Radius Triggered
+
+8. Settings
+
+Dark Mode
+
+Alarm Volume
+
+Alarm Sound Selection
+
+Flashlight On/Off
+
+Vibration On/Off
+
+Run on Boot
+
+9. Battery Optimization
+
+Guide user to disable battery optimization.
+
+10. Permissions
+
+Location
+
+Background Location
+
+Notification
+
+Vibration
+
+Flashlight
+
+11. UI
+
+Modern yellow + black theme.
+
+Smooth animations.
+
+Large buttons.
+
+Material 3.
+
+12. APK
+
+Project should compile without errors.
+
+Generate release APK.
+
+Folder structure should be production ready.
+
+README must explain setup.
+
+Do NOT use fake code.
+
+Use proper Flutter architecture.
