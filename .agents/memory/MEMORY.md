@@ -1,0 +1,1 @@
+- [Vite plugin duplicate-vite-instance typecheck break](vite-plugin-peer-dep-duplication.md) — adding vite-plugin-pwa (or similar plugins pulling in terser) can silently duplicate the `vite` package across the workspace and break typecheck in unrelated artifacts.
